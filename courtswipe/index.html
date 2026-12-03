@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support &amp; Privacy · CourtSwipe</title>
-  <meta name="description" content="Help for CourtSwipe: scoring on Apple Watch, match formats, syncing with iPhone, and contact. CourtSwipe collects no personal data.">
+  <meta name="description" content="Help for CourtSwipe: scoring tennis on Apple Watch, match formats, the iPhone app, notes, backup and CourtSwipe Pro. CourtSwipe collects no data.">
   <style>
     :root { --court: #0F5E3C; --court-dark: #0A4029; --lime: #DDF04D; --sky: #6EC6FF; --silver: #D7DEE2; --text: #F4F7F5; }
     * { box-sizing: border-box; }
@@ -44,6 +44,9 @@
     .you { color: var(--lime); font-weight: 700; }
     .opp { color: var(--sky); font-weight: 700; }
     kbd { background: rgba(0,0,0,.25); border-radius: 6px; padding: 1px 7px; font: inherit; font-size: 15px; }
+    table { width: 100%; border-collapse: collapse; margin: 6px 0 4px; font-size: 16px; }
+    th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid rgba(255,255,255,.15); vertical-align: top; }
+    th { color: var(--lime); font-weight: 600; }
     footer { color: var(--silver); opacity: .7; font-size: 14px; padding-bottom: 40px; }
   </style>
 </head>
@@ -67,152 +70,209 @@
 
       <h2>Scoring on Apple Watch</h2>
       <details>
+        <summary>How do I start a match?</summary>
+        <p>Open CourtSwipe on your watch. You're ready at 0&nbsp;-&nbsp;0. To change the format, tap <kbd>Format</kbd> at the bottom (or turn the Digital Crown) before the first point, then just start swiping. The first time, <strong>How to Score</strong> shows you the gestures in five quick pages.</p>
+      </details>
+      <details>
         <summary>How do I score a point?</summary>
-        <p>Swipe anywhere on the watch screen. Swipe <span class="you">right to left</span> to score for <span class="you">You</span>, and <span class="opp">left to right</span> for your <span class="opp">opponent</span>. Your score is always on the left in lime and your opponent's on the right in blue, matching the swipe directions. Each point plays a tap on your wrist.</p>
+        <p>Swipe anywhere on the score. Swipe <span class="you">right to left</span> to score for <span class="you">You</span>, and <span class="opp">left to right</span> for your <span class="opp">opponent</span>. Your score is in lime and your opponent's in blue. Each point plays a tap on your wrist, so you can score without looking.</p>
       </details>
       <details>
         <summary>I scored the wrong point. How do I fix it?</summary>
-        <p>Tap <kbd>Undo</kbd> in the bottom bar. Undo takes back the last point, set or server change, one step at a time. In automatic formats you can even undo the match point from the summary screen with <kbd>Undo Last Point</kbd>.</p>
+        <p>Swipe <strong>down</strong> to undo, or turn the Digital Crown <strong>down</strong>. Each one takes back one more step: a point, a server pick or a set decision. Undo has its own "falling" wrist tap, so you can feel it worked.</p>
+      </details>
+      <details>
+        <summary>Swiping down changed the format instead of undoing.</summary>
+        <p>Before the first point there's nothing to undo, so swiping down picks the next match format. Once you've scored, swiping down undoes.</p>
       </details>
       <details>
         <summary>How do I change who serves?</summary>
-        <p>At the very start of a set (0–0), tap the score of the player who should serve. The <kbd>*</kbd> next to a name in the header marks the server. After that, the serve switches automatically every game, and every two points in a tiebreak.</p>
+        <p>Before a set's first point, tap the player's name at the top or their big score. The tennis ball marks the server. After that, CourtSwipe switches the server every game.</p>
       </details>
       <details>
-        <summary>Where did the top and bottom bars go?</summary>
-        <p>That's <strong>Zoom Score</strong>: during a game the bars hide so the score fills the screen. They come back between games, or when you tap the score. You can turn it off in Settings (the gear in the bottom bar).</p>
+        <summary>What do Game Point, Break Point and the other badges mean?</summary>
+        <p>The badge above the score tells you what's at stake on the next point: <strong>Game Point</strong>, <strong>Break Point</strong> (the receiver can win the game), <strong>Set Point</strong> or <strong>Match Point</strong>, and <strong>Tiebreak</strong> during a tiebreak. When the match ends, a trophy marks the winner and the top lists every set.</p>
       </details>
       <details>
-        <summary>What's the difference between Quick Match and a planned match?</summary>
-        <p><strong>Quick Match</strong> uses Manual scoring: you decide when each set ends. When a set is won, the bottom bar shows <kbd>Next Set</kbd> and <kbd>End</kbd>, plus <kbd>TB7</kbd> at 6–6 and <kbd>TB10</kbd> when the sets are level. Swipe the bar to switch between these buttons and Undo.</p>
-        <p><strong>Planned matches</strong> (added on your iPhone) use the format you chose: the watch closes sets, starts tiebreaks and ends the match automatically.</p>
+        <summary>How do I restart a match, or start the next one?</summary>
+        <p>Tap <kbd>⋯</kbd> at the top (or swipe up, or turn the crown up), then <kbd>Restart</kbd>. Once a point is played you're asked first, since a restart can't be undone. Restarted matches aren't sent to your iPhone, so warm-ups don't spoil your record. When a match is over, tap <kbd>New Match</kbd> (or swipe up) instead: the finished match goes to your iPhone.</p>
       </details>
       <details>
-        <summary>What does "Deciding Point" mean?</summary>
-        <p>In No-Ad scoring there's no advantage: at 40–40 the next point wins the game. The watch shows "DECIDING POINT" when that point comes up. Turn on No-Ad in the match's format on iPhone, or in watch Settings before the first point.</p>
+        <summary>What's in the menu?</summary>
+        <p>Tap <kbd>⋯</kbd>, swipe up or turn the crown up: set controls (in Manual), <kbd>Restart</kbd>, <kbd>Settings</kbd> (colors and format), <kbd>How to Score</kbd> and <kbd>About</kbd>.</p>
       </details>
-
       <details>
-        <summary>Does it work for doubles?</summary>
-        <p>Yes. Choose <strong>Doubles</strong> in the match's settings on iPhone, or in watch Settings before the first point. The watch shows <strong>You/P2</strong> vs <strong>P3/P4</strong> (P2 is your partner), with whoever serves that team's next game first, and rotates the serve for you. Tap a team's score at 0–0 before it serves in a set to swap who serves first. Point Stats then split your team's serve between you and P2.</p>
+        <summary>Can I change the colors?</summary>
+        <p>Yes: <kbd>⋯</kbd> › <kbd>Settings</kbd> › <kbd>Colors</kbd>. <strong>Classic</strong> is court green; <strong>Night</strong> is black with high-contrast green, red and white.</p>
       </details>
-
       <details>
-        <summary>Can I pick an opponent I've played before?</summary>
-        <p>Yes. When you type an opponent's name on iPhone, people you've played come up under the field (with how many matches and the latest date); tap one to fill it in. The <strong>⌄</strong> button next to the name lists your recent opponents.</p>
+        <summary>I can't feel the wrist taps.</summary>
+        <p>On the watch, open Settings › Sounds &amp; Haptics and make sure <strong>Haptic Alerts</strong> is on.</p>
+      </details>
+      <details>
+        <summary>Can I open CourtSwipe from my watch face?</summary>
+        <p>Yes. Touch and hold the watch face, tap <kbd>Edit</kbd>, swipe to the complications, tap a slot and choose <strong>CourtSwipe</strong>. It's a one-tap shortcut to the app; it doesn't show a score.</p>
       </details>
 
       <h2>Formats</h2>
       <details>
-        <summary>Which formats are supported?</summary>
-        <p>Best of 1, 3 or 5 sets; 4, 6 or 8 games per set; a tiebreak to 7 at 6–6 (or 4–4 / 8–8 for short or long sets); an optional 10-point match tiebreak in place of the deciding set; No-Ad; and fixed-game sets (for example exactly 4 games per set, with the winner decided by total games). Quick Match is fully Manual.</p>
+        <summary>Which formats are there?</summary>
+        <table>
+          <tr><th>Format</th><th>How it works</th></tr>
+          <tr><td>1 Set · 6 Games</td><td>A single set to 6 games, won by 2, tiebreak to 7 at 6–6. Free</td></tr>
+          <tr><td>Manual</td><td>Nothing ends by itself: you pick Next Set, Tie Break, TB10 or End. Free</td></tr>
+          <tr><td>Best of 3 Sets (Pro)</td><td>First to 2 sets, tiebreak to 7 at 6–6</td></tr>
+          <tr><td>Best of 5 Sets (Pro)</td><td>First to 3 sets, tiebreak to 7 at 6–6</td></tr>
+          <tr><td>Best of 3 or 5 · No-Ad · Final TB10 (Pro)</td><td>At deuce the next point wins the game; at sets level, a 10-point tiebreak decides the match</td></tr>
+        </table>
+        <p>Pick one before the first point: tap <kbd>Format</kbd>, swipe down, or turn the Digital Crown. <strong>About the Formats</strong>, at the bottom of the format list, explains each one. Restart keeps your format.</p>
       </details>
       <details>
-        <summary>Can I change a match's format after it's played?</summary>
-        <p>No. The format can be edited while the match is upcoming, and is locked once it has a result, so your stats stay consistent.</p>
+        <summary>How does Manual work?</summary>
+        <p>For matches with house rules. Once a set is won, big buttons appear at the bottom: <kbd>Next Set</kbd> or <kbd>End</kbd>. At 6–6, <kbd>Tie Break</kbd>. When the sets are level, <kbd>TB10</kbd> (a 10-point match tiebreak) or <kbd>Next Set</kbd>. They stay until you pick one, and every choice can be undone with a swipe down.</p>
       </details>
 
-      <h2>iPhone and syncing</h2>
+      <h2>Doubles</h2>
       <details>
-        <summary>Can I import matches from a spreadsheet?</summary>
-        <p>Yes. Save the sheet as CSV, then on the iPhone hold <kbd>+</kbd> on Home or Schedule and choose <kbd>Import from CSV…</kbd>. The first row names the columns: <code>date</code> and <code>opponent</code> are required; <code>time</code>, <code>score</code>, <code>sets</code>, <code>games</code> and <code>noad</code> are optional. A row with a score becomes a played result and a row without one becomes an upcoming match. Matches CourtSwipe already has are skipped. Tap <kbd>Share Template</kbd> in the import screen for an example file.</p>
-      </details>
-      <details>
-        <summary>What happens to my matches if I delete the app?</summary>
-        <p>They're stored only on your iPhone, so deleting the app deletes them. Back them up first: tap the share button at the top left of Home, then <kbd>Share Backup</kbd> and save the file to Files or iCloud Drive. After reinstalling, open the same screen and tap <kbd>Restore from Backup…</kbd>: every match comes back with its point stats. <kbd>Share Spreadsheet (CSV)</kbd> exports your matches for Numbers or Excel.</p>
-      </details>
-      <details>
-        <summary>What are Match Recaps and Coach's Notes?</summary>
-        <p>With CourtSwipe Pro, on an iPhone with Apple Intelligence (iPhone 15 Pro or newer, iOS 26 or later), Apple Intelligence writes a short recap of each played match and coaching notes on the Stats tab. It runs entirely on your iPhone: nothing is sent anywhere. All numbers come from CourtSwipe's own stats, but the generated text can contain mistakes. If you don't see them, check that Apple Intelligence is turned on in Settings.</p>
-      </details>
-      <details>
-        <summary>Where can I see all my past matches?</summary>
-        <p>On the iPhone's Home tab, tap <kbd>See All</kbd> next to Recent. <strong>All Matches</strong> lists every played match. You can filter by <kbd>Won</kbd> or <kbd>Lost</kbd>, search by opponent, and use the filter button to sort by date or opponent, show only matches scored on Apple Watch, or pick a format. Without CourtSwipe Pro it lists your newest 5. Older results are still saved and appear as soon as you unlock Pro.</p>
-      </details>
-      <details>
-        <summary>My planned match doesn't appear on the watch.</summary>
-        <p>Check that:</p>
-        <ul>
-          <li>The match is scheduled between 12 hours ago and 14 days from now (up to 20 matches are sent).</li>
-          <li>Your Apple Watch is paired with this iPhone and the CourtSwipe watch app is installed (Watch app on iPhone → My Watch → scroll to Available Apps).</li>
-          <li>Open the iPhone app once after adding the match; it sends the list when it changes.</li>
-        </ul>
-        <p>On the watch, start a new match (Settings → New Match) to see the updated list.</p>
-      </details>
-      <details>
-        <summary>A result from the watch hasn't shown up on my iPhone.</summary>
-        <p>Open the iPhone app. Results arrive immediately when the iPhone app is running, and otherwise they're queued by the system and delivered the next time it opens. Keep Bluetooth on and your iPhone near the watch. Results are also stored on the watch, so nothing is lost while you wait.</p>
-      </details>
-      <details>
-        <summary>Can I use the iPhone app without an Apple Watch?</summary>
-        <p>Yes. Plan matches and enter results by hand with <kbd>Record Result</kbd> in any saved match. Swipe scoring and point-by-point stats need the watch app.</p>
-      </details>
-      <details>
-        <summary>Why don't some matches have Point Stats?</summary>
-        <p>Point stats come from the point log the watch records while you score. Results entered by hand on iPhone only have set scores.</p>
-      </details>
-      <details>
-        <summary>I reopened a finished match with Undo. What happens on my iPhone?</summary>
-        <p>The result is withdrawn from your iPhone until you finish the match again. A planned match goes back to your schedule, and a Quick Match result is removed.</p>
+        <summary>Does it work for doubles?</summary>
+        <p>The watch scores singles. If you played doubles, mark it on your iPhone afterward: open the match, tap <kbd>✏️</kbd>, turn on <strong>Doubles</strong> and add your partner's and opponents' names. It moves to the <strong>Doubles</strong> list, which has its own record and streak.</p>
       </details>
 
-      <h2>Privacy and data</h2>
+      <h2>iPhone app</h2>
       <details>
-        <summary>Is my data uploaded anywhere?</summary>
-        <p>No. There's no account and no server: your matches stay on your iPhone and Apple Watch. See the <a href="#privacy">Privacy Policy</a> below.</p>
+        <summary>A finished match isn't on my iPhone.</summary>
+        <p>Matches are sent when you tap <kbd>New Match</kbd> (or swipe up) after the match ends, and wait in line if your iPhone is away or off. Bring your iPhone near the watch and open the CourtSwipe iPhone app. Restarted matches are never sent.</p>
       </details>
       <details>
-        <summary>How do I delete my matches?</summary>
-        <p>Swipe to delete in Schedule, or open a match and tap Delete. Deleting the app removes all of its data from that device.</p>
+        <summary>The live score doesn't show on my iPhone.</summary>
+        <p>Keep your iPhone nearby with Bluetooth on, and open the CourtSwipe iPhone app. The <strong>Live now</strong> row appears after the first point, with the score, who's serving and what's at stake. Tap it to see the whole court on screen.</p>
       </details>
+      <details>
+        <summary>An old live score is stuck on my iPhone.</summary>
+        <p>Open CourtSwipe on the watch and it clears itself. Live scores older than an hour are also hidden automatically.</p>
+      </details>
+      <details>
+        <summary>What's in a match recap?</summary>
+        <p>Tap any match: the result and date, the score set by set, breaks of serve, points won on serve and match length. If you've played that opponent before, <strong>Last Time</strong> shows how it went.</p>
+      </details>
+      <details>
+        <summary>How do I add notes?</summary>
+        <p>In a recap, tap <kbd>Add Notes</kbd>. Five quick choices: what kind of match, where, when, how you played and how strong your opponent was. Places you've used before show as buttons; tap a chosen option again to clear it.</p>
+      </details>
+      <details>
+        <summary>How are my record, win rate and streak worked out?</summary>
+        <p>The banner shows your record (wins–losses, plus ties for drawn matches), win rate (rounded down) and current streak, counted from your newest match. Singles and Doubles each have their own list and record, so check you're looking at the right one.</p>
+      </details>
+      <details>
+        <summary>How do I sort or delete matches?</summary>
+        <p>Tap <kbd>↑↓</kbd> to sort by newest, oldest, opponent, result or longest match (newest first is free; the others come with CourtSwipe Pro). To delete, swipe left on a match and tap <kbd>Delete</kbd>, or tap <kbd>Delete Match</kbd> in its recap. You'll always be asked first, because a deleted match can't be brought back, not even from the backup.</p>
+      </details>
+
+      <h2>Backup and new devices</h2>
+      <details>
+        <summary>Do I need to back up my matches?</summary>
+        <p>No. CourtSwipe backs up automatically after every change: to iCloud Drive if it's on, otherwise to your iPhone (Files › On My iPhone › CourtSwipe). To see where it's saved and when, tap <kbd>ⓘ</kbd> › <strong>Automatic Backup</strong>.</p>
+      </details>
+      <details>
+        <summary>I got a new iPhone (or reinstalled). Where are my matches?</summary>
+        <p>Sign in with the same Apple Account, turn on iCloud Drive, and open CourtSwipe. Your matches, names and notes come back on their own.</p>
+      </details>
+
+      <h2>CourtSwipe Pro</h2>
+      <details>
+        <summary>What's free and what's Pro?</summary>
+        <p><strong>Free:</strong> scoring on the watch in 1 Set · 6 Games and Manual, and on the iPhone the live score, recaps, names, doubles, notes, your season record, backup of every match, and your 5 latest matches per list.</p>
+        <p><strong>Pro</strong>, a one-time purchase with no subscription, adds Best of 3 and Best of 5 Sets on the watch (also with No-Ad and a 10-point final tiebreak), your full match history and every sort order.</p>
+      </details>
+      <details>
+        <summary>How do I buy Pro?</summary>
+        <p>In the iPhone app: <kbd>ⓘ</kbd> › <strong>CourtSwipe Pro</strong>, or tap any lock. The watch doesn't sell Pro: a locked format there says "Unlock on your iPhone". One purchase unlocks your watch too.</p>
+      </details>
+      <details>
+        <summary>Where did my older matches go?</summary>
+        <p>Without Pro, each list shows your 5 latest matches. The older ones are kept and backed up, your record still counts them, and they all show again with Pro.</p>
+      </details>
+      <details>
+        <summary>I bought Pro but it's still locked.</summary>
+        <p>On the iPhone, tap <kbd>ⓘ</kbd> › <strong>CourtSwipe Pro</strong> › <kbd>Restore Purchase</kbd>; you won't be charged again. For the watch, open CourtSwipe on your iPhone with the watch nearby, then on the watch: it unlocks the next time the two connect and remembers it, even offline. Both devices need the Apple Account that bought it.</p>
+      </details>
+      <details>
+        <summary>How do I get a refund?</summary>
+        <p>Purchases are handled by Apple, so refunds are too: request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Nothing is deleted. Without Pro, the watch goes back to 1 Set · 6 Games (or Manual) and the iPhone shows your 5 latest matches until Pro is restored.</p>
+      </details>
+
+      <h2>When you email me</h2>
+      <p>To help me help you faster, please include:</p>
+      <ul>
+        <li>Your iPhone model and iOS version (Settings › General › About).</li>
+        <li>Your Apple Watch model and watchOS version (Watch app › General › About).</li>
+        <li>The CourtSwipe version (on the About screen, on either device).</li>
+        <li>What you did, what you expected, and what happened instead. A screenshot helps a lot.</li>
+      </ul>
 
       <h2>Requirements</h2>
-      <p>iPhone with iOS 18.6 or later. Apple Watch with watchOS 11.6 or later for scoring.</p>
+      <p>Apple Watch with watchOS 11 or later. iPhone with iOS 18 or later.</p>
     </section>
 
     <section id="privacy">
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective November 8, 2026</p>
+      <p class="updated">Effective December 1, 2026</p>
 
       <div class="summary">
         <strong>The short version</strong>
         <ul>
-          <li>CourtSwipe does not collect, store or share any personal data on any server.</li>
-          <li>There are no accounts, ads, analytics or tracking.</li>
-          <li>Your matches stay on your iPhone and your Apple Watch.</li>
+          <li>CourtSwipe collects no data. I never receive your matches.</li>
+          <li>There are no accounts, ads, analytics, tracking or third-party services.</li>
+          <li>Your matches stay on your Apple Watch, your iPhone and your own iCloud Drive.</li>
         </ul>
       </div>
 
       <h2>Who we are</h2>
-      <p>CourtSwipe (the "app") is an iPhone app with a companion Apple Watch app, made by Alejandro, an independent developer ("I", "me"). This policy explains what happens to information you enter in the app.</p>
+      <p>CourtSwipe (the "app") is an Apple Watch app with a companion iPhone app, made by Alejandro Fuentes, an independent developer ("I", "me"). This policy explains what happens to information in the app.</p>
 
       <h2>Information the app stores</h2>
-      <p>To work, the app keeps the following information <strong>only on your own devices</strong>:</p>
+      <p>The app keeps only what it needs to score your matches and show your history, <strong>only on your own devices or in your own iCloud account</strong>:</p>
       <ul>
-        <li><strong>Matches you plan:</strong> the opponent name you type, the date and time, and the scoring format.</li>
-        <li><strong>Match results:</strong> the games won in each set and, for matches scored on Apple Watch, a log of each point (who won it, who served, and when it was played).</li>
-        <li><strong>Settings:</strong> display preferences, such as Zoom Score on the watch.</li>
+        <li><strong>The match being scored:</strong> on your Apple Watch, in memory only. The watch keeps no match history.</li>
+        <li><strong>Finished matches:</strong> the scores, date, match length and stats (breaks of serve, points won on serve), on your iPhone.</li>
+        <li><strong>Names and doubles:</strong> opponents and your doubles partner, and whether a match was doubles, on your iPhone only. They're never sent to the watch.</li>
+        <li><strong>Match notes:</strong> the type of match, the place you type, the date, how you played and your opponent's level, on your iPhone only.</li>
+        <li><strong>Settings:</strong> on the watch, the match format, colors, whether How to Score was shown and whether Pro is unlocked; on the iPhone, the sort order, the Singles/Doubles list, whether the welcome screens and Pro notice were shown, and when to ask for a rating.</li>
+        <li><strong>Backup file:</strong> "CourtSwipe Backup.json", in your iCloud Drive, or on your iPhone if iCloud Drive is off.</li>
       </ul>
-      <p>This information never leaves your devices except as described in the next section. I can't see it, and I have no server that receives it.</p>
 
-      <h2>Sharing between your iPhone and Apple Watch</h2>
-      <p>The app sends your upcoming matches from your iPhone to your paired Apple Watch, and finished match results from the watch back to your iPhone. This uses Apple's WatchConnectivity framework, which transfers data directly between your own devices. It doesn't go through any server operated by me.</p>
+      <h2>Sharing between your Apple Watch and iPhone</h2>
+      <p>The live score and finished matches travel directly from your watch to your paired iPhone through Apple's WatchConnectivity framework, and your iPhone tells the watch whether CourtSwipe Pro is unlocked. Nothing passes through any server operated by me.</p>
+
+      <h2>iCloud Drive backup</h2>
+      <p>If iCloud Drive is on, the backup file is saved in your personal iCloud Drive and handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. I can't access your iCloud Drive.</p>
+
+      <h2>Purchases</h2>
+      <p>CourtSwipe Pro is a one-time in-app purchase handled entirely by Apple through the App Store. The app only checks with Apple whether your Apple Account owns Pro. I don't receive your name, email address, payment details or Apple Account; Apple gives developers only aggregated sales reports.</p>
+
+      <h2>Crash reports</h2>
+      <p>If you've chosen to share analytics with app developers (Settings › Privacy &amp; Security › Analytics &amp; Improvements), Apple may send me anonymous crash reports. These are collected by Apple, not by the app, and can't be used to identify you. You can turn this off at any time.</p>
 
       <h2>What the app does not do</h2>
       <ul>
         <li>It doesn't require an account or sign-in.</li>
-        <li>It doesn't connect to the internet or to any server operated by me or anyone else.</li>
+        <li>It doesn't send your information to any server operated by me or anyone else.</li>
         <li>It contains no advertising, analytics or third-party tracking code (SDKs).</li>
         <li>It doesn't track you across apps or websites.</li>
         <li>It doesn't access your location, health data, contacts, photos, camera or microphone.</li>
-        <li>It doesn't sell or share any information with anyone.</li>
+        <li>It doesn't sell, rent or share any information with anyone.</li>
       </ul>
 
-      <h2>Backups</h2>
-      <p>If you use iCloud Backup or back up your iPhone to a computer, the app's data is included in that backup, like any other app's. Apple handles those backups under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+      <h2>If you email me</h2>
+      <p>I receive your email address and whatever you choose to include. That's used only to answer you, never shared or sold, and deleted when it's no longer needed.</p>
 
       <h2>Deleting your data</h2>
-      <p>You can delete any match in the app (swipe to delete in Schedule, or Delete in the match editor). Deleting the app from your iPhone or Apple Watch removes all of its data from that device.</p>
+      <ul>
+        <li><strong>A match:</strong> swipe left on it in the iPhone app, or tap <kbd>Delete Match</kbd> in its recap. It's also removed from the backup.</li>
+        <li><strong>Names or notes:</strong> edit the match on your iPhone and clear them.</li>
+        <li><strong>Everything on a device:</strong> delete CourtSwipe from your iPhone or Apple Watch.</li>
+        <li><strong>The backup:</strong> in the Files app, delete "CourtSwipe Backup.json" from iCloud Drive › CourtSwipe (or On My iPhone › CourtSwipe), or remove CourtSwipe's data in Settings › [your name] › iCloud › Manage Account Storage.</li>
+      </ul>
 
       <h2>Children</h2>
       <p>The app is suitable for all ages and collects no personal information from anyone, including children under 13.</p>
