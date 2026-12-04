@@ -23,5 +23,11 @@
    <Group
       location = "group:taptennis"
       name = "taptennis">
+      <FileRef
+         location = "group:index.html">
+      </FileRef>
+      <FileRef
+         location = "group:promo.html">
+      </FileRef>
    </Group>
 </Workspace>
