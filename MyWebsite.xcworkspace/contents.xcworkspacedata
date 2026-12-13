@@ -23,6 +23,10 @@
    <Group
       location = "group:taptennis"
       name = "taptennis">
+      <FileSystemSynchronizedGroup
+         location = "group:images"
+         name = "images">
+      </FileSystemSynchronizedGroup>
       <FileRef
          location = "group:index.html">
       </FileRef>
