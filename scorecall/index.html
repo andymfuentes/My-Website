@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TapTennis Support</title>
-<meta name="description" content="Support, FAQ, contact, and privacy policy for TapTennis, the tap-to-score Apple Watch tennis scoreboard.">
+<title>ScoreCall Support</title>
+<meta name="description" content="Support, FAQ, contact, and privacy policy for ScoreCall, the Apple Watch tennis scorekeeper.">
 <meta name="color-scheme" content="light dark">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap');
@@ -289,7 +289,7 @@
   }
   .privacy-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+    grid-template-columns:repeat(3, 1fr);
     gap:1px;
     background:var(--line);
     border:1px solid var(--line);
@@ -342,7 +342,7 @@
         <circle cx="16" cy="16" r="15" fill="var(--accent)"/>
         <path d="M16 1c-3.2 4-3.2 26 0 30M1 16c4-3.2 26-3.2 30 0" stroke="var(--accent-ink)" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.55"/>
       </svg>
-      <span class="brand-name">TapTennis</span>
+      <span class="brand-name">ScoreCall</span>
     </a>
     <nav class="toplinks">
       <a href="#overview">Overview</a>
@@ -355,20 +355,20 @@
 
 <div class="wrap" id="top">
 
-  <div class="hero">
+  <div class="hero" id="support">
     <span class="hero-tag"><span class="dot"></span>SUPPORT CENTER</span>
-    <h1>Help with TapTennis</h1>
-    <p class="lede">TapTennis is a tap-to-score board for Apple Watch. This page covers how it works, answers to common questions, how to reach us, and our privacy policy.</p>
+    <h1>Help with ScoreCall</h1>
+    <p class="lede">ScoreCall keeps your tennis score on Apple Watch. This page covers how it works, common questions, how to reach us, and our privacy policy.</p>
   </div>
 
   <section id="overview">
     <span class="eyebrow">0–0 · LOVE ALL</span>
-    <h2>How TapTennis works</h2>
-    <p>TapTennis turns your Apple Watch into a full tennis scoreboard. Tap once each time you win a point, and TapTennis tracks games, sets, and match score for you — love, 15, 30, 40, deuce, and advantage — right on your wrist. No account, nothing to set up, and no phone required to play.</p>
+    <h2>How ScoreCall works</h2>
+    <p>Tap who won the point, and ScoreCall works out the rest: games, sets, deuce, tiebreaks and who serves next. No account, and no iPhone needed on court. ScoreCall was previously called TapTennis.</p>
     <ol class="steps">
-      <li><span class="num">01</span><span>Open TapTennis — it starts a fresh match at 0–0, ready to play.</span></li>
-      <li><span class="num">02</span><span>Tap the screen once every time you win a point. TapTennis updates the score and calls games and sets automatically.</span></li>
-      <li><span class="num">03</span><span>Glance at your wrist between points — the current game, set, and match score are always on screen.</span></li>
+      <li><span class="num">01</span><span>Choose your match type and rules, then tap <strong>Start Match</strong>.</span></li>
+      <li><span class="num">02</span><span>Tap the <strong>top half</strong> of the screen when you win a point, and the <strong>bottom half</strong> when your opponent does.</span></li>
+      <li><span class="num">03</span><span><strong>Swipe down</strong> to undo the last point. <strong>Swipe up</strong> for options, including Restart.</span></li>
     </ol>
   </section>
 
@@ -379,54 +379,58 @@
 
       <details>
         <summary>How do I undo a point I tapped by mistake?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p><strong>Swipe down</strong> anywhere on the scoreboard. Each swipe steps back one point at a time through the match, so you can back out a mis-tap without losing the rest of the score. You'll feel a haptic tap when it works, and a short buzz when there's nothing left to undo.</p>
+        <p><strong>Swipe down</strong> on the score. Each swipe takes back one more point. It works after the match has ended too, if the last tap was a mistake.</p>
       </details>
 
       <details>
-        <summary>My taps aren't registering mid-match — what's wrong?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p>The most common cause is Water Lock. If you turned it on to keep sweat or rain from triggering the screen, the display stops accepting taps until you turn it off — twist the Digital Crown to unlock and clear the water.</p>
-        <p>If Water Lock is off and taps still aren't landing, dry the screen and your fingertip, and check that your watch face isn't obstructed by a screen protector edge.</p>
+        <summary>My taps aren't working. What's wrong?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p>Water Lock may be on. Turn the Digital Crown to unlock the screen. If that isn't it, dry the screen and your fingertip and try again.</p>
       </details>
 
       <details>
-        <summary>Does TapTennis handle tiebreaks and no-ad scoring?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p>Yes. TapTennis switches to tiebreak point-counting automatically at 6-6 in a set, and you can turn on No-Ad (sudden-death deuce) scoring from Settings before a match starts.</p>
+        <summary>What do the * and the small numbers mean?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p>The <strong>*</strong> is next to the player who's serving. The small numbers under each name are the games won in each set, with the current set in bold. The line in the middle shows what's at stake, such as Break Point or Set Point.</p>
       </details>
 
       <details>
-        <summary>How much does TapTennis cost?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p>TapTennis is a one-time <strong>$1.99</strong> purchase on the App Store, and everything is included: <strong>1 Set</strong>, <strong>Best of 3</strong>, <strong>Best of 5</strong>, <strong>3 Sets × 4 Games</strong>, every scoring rule, match stats and <strong>Match History</strong>. No in-app purchases, no subscription, no ads, no account. If you downloaded an earlier free version, update to 2.1.1 or later and everything is unlocked for you too — there's nothing to buy or restore.</p>
+        <summary>Which match types can I play?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p><strong>1 Set</strong>, <strong>Best of 3</strong>, <strong>Best of 5</strong>, or <strong>3 Sets, 4 Games</strong>. You can also choose who serves first, turn on <strong>No Advantage</strong> (at 40–40, the next point wins the game), or play a 10-point tiebreak in place of the final set.</p>
+        <p>3 Sets, 4 Games always plays all three sets with exactly four games in each. Whoever wins more sets wins. If sets are level, total games decide, and if those are level it's a tie.</p>
       </details>
 
       <details>
-        <summary>Do I need my iPhone nearby, or an internet connection?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p>No. Scoring runs entirely on the watch and works in Airplane Mode, out of Bluetooth range of your phone, or on a court with no signal at all. No iPhone is required.</p>
+        <summary>Does ScoreCall handle tiebreaks?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p>Yes. A 7-point tiebreak starts by itself at 6–6, and ScoreCall shows who serves each point.</p>
       </details>
 
       <details>
-        <summary>Does TapTennis save my match history?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p>Yes. When you finish a match — or end one early by swiping up and choosing <strong>End Match</strong> — TapTennis saves it to your <strong>Match History</strong>, found in Settings. It keeps your <strong>last 20</strong> matches, each with the result, the set-by-set scores, and the date and time you played. Tap a match to reopen its full result screen, including stats (breaks, serve points won, and duration). Swipe a record left to delete it; the oldest one rolls off once a twenty-first is saved.</p>
-        <p>This history is stored only on your own watch — it's never uploaded, synced to a server, or shared. See the Privacy section below for details.</p>
+        <summary>How do I restart or start a new match?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p><strong>Swipe up</strong>, choose <strong>Restart…</strong>, then tap <strong>Start Match</strong>. When a match ends, tap <strong>New Match</strong>. A match you restart before it's finished isn't saved.</p>
       </details>
 
       <details>
-        <summary>Which Apple Watch models does TapTennis support?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p>Any Apple Watch running watchOS 10.6 or later. TapTennis is a standalone watch app and does not require a paired iPhone to be present while you're playing.</p>
+        <summary>Are my matches saved?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p>Yes. Your last 20 finished matches are in <strong>Match History</strong>, at the bottom of the New Match screen. Tap one for its set scores, breaks of serve, points won on serve and match time. Swipe one left to delete it.</p>
       </details>
 
       <details>
-        <summary>Will keeping score with TapTennis drain my battery?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p>TapTennis is a simple, screen-on scoreboard, so battery use is comparable to any single app you keep open during a match — roughly what you'd expect from an hour or two of active use.</p>
+        <summary>I used TapTennis. Where are my old matches?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p>TapTennis is now ScoreCall. Matches saved in TapTennis don't carry over to the new match history.</p>
       </details>
 
       <details>
-        <summary>How do I start a new match without closing the app?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p><strong>Swipe up</strong> on the scoreboard and choose <strong>End Match</strong>. That saves the match you just played to your history, starts fresh at 0–0 with your current settings, and opens the menu (tap <strong>Done</strong> to get back to scoring). Choose <strong>Continue</strong> if you swiped by accident. Before any point has been played, swiping up just opens the menu. When a match finishes, a result screen also pops up with a <strong>New Match</strong> button that does the same thing.</p>
+        <summary>Do I need my iPhone or an internet connection?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p>No. ScoreCall runs entirely on your watch and works in Airplane Mode.</p>
       </details>
 
       <details>
-        <summary>Where can I see all the controls?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-        <p>Open the menu (swipe up from a fresh scoreboard) and tap <strong>How to Score</strong>. Four cards walk through every control, one per card: tap <strong>You</strong>, tap <strong>Opponent</strong>, <strong>swipe down</strong> to undo, and <strong>swipe up</strong> for the menu. <strong>About</strong> in the same menu shows your app version.</p>
+        <summary>Which Apple Watch models work with ScoreCall?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p>Any Apple Watch running watchOS 11 or later.</p>
+      </details>
+
+      <details>
+        <summary>Is there a subscription?<svg class="chev" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+        <p>No. ScoreCall has no subscription, in-app purchases, ads or account. Any price is shown on its App Store page.</p>
       </details>
 
     </div>
@@ -456,27 +460,28 @@
       </div>
     </form>
 
-    <p class="direct-email">Prefer to write directly? Email <a href="mailto:andymfuentes@yahoo.com?subject=TapTennis%20support">andymfuentes@yahoo.com</a>.</p>
+    <p class="direct-email">Prefer to write directly? Email <a href="mailto:andymfuentes@yahoo.com?subject=ScoreCall%20support">andymfuentes@yahoo.com</a>.</p>
   </section>
 
   <section id="privacy">
     <span class="eyebrow">GAME · SET · MATCH</span>
     <h2>Privacy policy</h2>
-    <p>Data collected by TapTennis: <span class="love">love.</span> Nothing about you or your matches ever leaves your own devices.</p>
+    <p>Data collected by ScoreCall: <span class="love">love.</span> We never see your matches or anything about you.</p>
     <p class="muted">Specifically:</p>
 
     <div class="privacy-grid">
       <div class="privacy-item"><span class="k">ACCOUNTS</span><span class="v">None required</span></div>
-      <div class="privacy-item"><span class="k">MATCH DATA</span><span class="v">Saved on your device only</span></div>
+      <div class="privacy-item"><span class="k">MATCH DATA</span><span class="v">Saved on your watch</span></div>
       <div class="privacy-item"><span class="k">LOCATION</span><span class="v">Not accessed</span></div>
       <div class="privacy-item"><span class="k">HEALTH DATA</span><span class="v">Not accessed</span></div>
       <div class="privacy-item"><span class="k">ANALYTICS / ADS</span><span class="v">None</span></div>
       <div class="privacy-item"><span class="k">THIRD PARTIES</span><span class="v">Data shared with none</span></div>
     </div>
 
-    <p>TapTennis does not collect, transmit, sell, or store any personal information on any server. Your live match score and your recent-match history (the last 20 matches — their results, set scores, stats, and dates) are stored only on your own Apple Watch, using the device's local storage. This data never leaves your watch: it isn't uploaded, synced to a server, or shared with anyone, and you can delete any saved match at any time. TapTennis does not use HealthKit, location services, third-party analytics, or advertising SDKs, and it does not require an internet connection to keep score. TapTennis is bought through the App Store; Apple processes the payment, and TapTennis never sees your payment details or Apple Account information. The app itself makes no network requests.</p>
-    <p>If this policy ever changes — for example, if a future version adds an optional feature that uses data — this page will be updated first, and the "effective" date below will change accordingly.</p>
-    <p class="muted">Effective December 15, 2026. Applies to the TapTennis app for Apple Watch.</p>
+    <p>ScoreCall does not collect, transmit, sell or share any personal information, and the app makes no network requests. Your last 20 finished matches (date, match type, result, set scores and stats) are saved on your Apple Watch. They may be included in the backups Apple makes of your own devices. You can delete a match at any time by swiping it left in Match History, and deleting the app deletes them all.</p>
+    <p>ScoreCall does not use HealthKit, location services, analytics or advertising. If you get the app from the App Store, Apple handles the download and any payment, and we never see your payment details. If you email us, we use your message and address only to reply.</p>
+    <p>If this policy changes, this page will be updated first, along with the date below.</p>
+    <p class="muted">Effective December 19, 2026. Applies to the ScoreCall app for Apple Watch, previously called TapTennis.</p>
   </section>
 
   <footer>
@@ -495,7 +500,7 @@
       var name = form.name.value.trim();
       var email = form.email.value.trim();
       var message = form.message.value.trim();
-      var subject = encodeURIComponent('TapTennis support — ' + (name || 'message'));
+      var subject = encodeURIComponent('ScoreCall support: ' + (name || 'message'));
       var body = encodeURIComponent(message + '\n\n— ' + name + (email ? ' (' + email + ')' : ''));
       window.location.href = 'mailto:andymfuentes@yahoo.com?subject=' + subject + '&body=' + body;
     });

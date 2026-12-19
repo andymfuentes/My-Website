@@ -21,8 +21,8 @@
       location = "group:profile.html">
    </FileRef>
    <Group
-      location = "group:taptennis"
-      name = "taptennis">
+      location = "group:scorecall"
+      name = "scorecall">
       <FileSystemSynchronizedGroup
          location = "group:images"
          name = "images">
